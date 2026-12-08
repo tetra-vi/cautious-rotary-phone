@@ -25,9 +25,21 @@ export const heroStats = [
   { value: 24, suffix: "/7", label: "Agents that never sleep" },
 ];
 
-export const clients = [
-  "Ezy Sim", "WedsBook", "Royal Xpose", "Ignite Sports Club", "Delft Village Stay",
-  "Nature Wins", "PT HVAC Solutions", "Mankatha Pvt Ltd", "Nithiya's Active Queens",
+export type ClientLogo = { name: string; logo: string; tone?: boolean };
+
+/** Logos cut out from the old site's client strip. tone = keep greyscale detail instead of a flat silhouette. */
+export const clients: ClientLogo[] = [
+  { name: "Ezy Sim", logo: "ezy-sim" },
+  { name: "Royal Xpose", logo: "royal-xpose" },
+  { name: "Ignite Sports Club", logo: "ignite-sports-club" },
+  { name: "WedsBook", logo: "wedsbook" },
+  { name: "Delft Village Stay", logo: "delft-village-stay" },
+  { name: "Wraps in 6ix", logo: "wraps-in-6ix", tone: true },
+  { name: "Mankatha", logo: "mankatha" },
+  { name: "PT HVAC Solutions", logo: "pt-hvac" },
+  { name: "Vanni Cashew", logo: "vanni-cashew" },
+  { name: "Nithiya's Active Queens", logo: "naq", tone: true },
+  { name: "Vijeay", logo: "vijeay" },
 ];
 
 export type Accent = "cyan" | "teal" | "green" | "blue";

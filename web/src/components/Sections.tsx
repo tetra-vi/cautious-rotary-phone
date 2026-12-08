@@ -1,25 +1,52 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Link } from "react-router";
-import { capabilities, clients, contact, method, scenarios, studio, testimonials, work } from "../content";
+import { capabilities, clients, contact, type ClientLogo, method, scenarios, studio, testimonials, work } from "../content";
 import { formatDate, posts } from "../lib/posts";
 import { Select, type SelectOption } from "./Select";
 import { Icon, Reveal, SectionHead, SpotCard } from "./ui";
 
-/* ---------- trust marquee ---------- */
-export function Trust() {
-  const row = [...clients, ...clients];
+/* ---------- trust ---------- */
+function LogoRail({ items, reverse }: { items: ClientLogo[]; reverse?: boolean }) {
   return (
-    <section className="trust" aria-label="Clients">
-      <p className="trust-label">Trusted by growing brands</p>
-      <div className="marquee">
-        <div className="marquee-track">
-          {row.map((c, i) => (
-            <span key={i} aria-hidden={i >= clients.length}>
-              {c}
-            </span>
-          ))}
-        </div>
+    <ul className={`rail${reverse ? " reverse" : ""}`}>
+      {[...items, ...items].map((c, i) => (
+        <li key={i} className={`logo-tile${c.tone ? " tone" : ""}`} aria-hidden={i >= items.length || undefined}>
+          <img src={`/assets/clients/${c.logo}.png`} alt={i >= items.length ? "" : c.name} loading="lazy" decoding="async" />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export function Trust() {
+  const half = Math.ceil(clients.length / 2);
+  return (
+    <section className="trust" aria-labelledby="trust-title">
+      <div className="container">
+        <Reveal>
+          <div className="trust-panel">
+            <div className="trust-intro">
+              <span className="eyebrow">Trusted by growing brands</span>
+              <p id="trust-title" className="trust-title">
+                Teams in hospitality, retail, sport and services build with Tetra VI.
+              </p>
+              <div className="trust-count">
+                <strong>{clients.length}</strong>
+                <span>
+                  brands shipped
+                  <br />
+                  and counting
+                </span>
+              </div>
+            </div>
+            <div className="trust-rails">
+              <LogoRail items={clients.slice(0, half)} />
+              <LogoRail items={clients.slice(half)} reverse />
+              <span className="trust-scan" aria-hidden="true" />
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
