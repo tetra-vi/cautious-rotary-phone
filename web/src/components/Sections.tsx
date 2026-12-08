@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Link } from "react-router";
 import { capabilities, clients, contact, method, scenarios, studio, testimonials, work } from "../content";
 import { formatDate, posts } from "../lib/posts";
+import { Select, type SelectOption } from "./Select";
 import { Icon, Reveal, SectionHead, SpotCard } from "./ui";
 
 /* ---------- trust marquee ---------- */
@@ -360,6 +361,14 @@ export const interests = [
   "Design / Web / App Development",
 ];
 
+const interestOptions: SelectOption[] = [
+  { value: interests[0], icon: "agent", hint: "Agents that act across your tools" },
+  { value: interests[1], icon: "model", hint: "Prediction, vision & language models" },
+  { value: interests[2], icon: "chat", hint: "24/7 support and sales assistants" },
+  { value: interests[3], icon: "chart", hint: "Dashboards, pipelines & forecasting" },
+  { value: interests[4], icon: "code", hint: "Products, sites and apps" },
+];
+
 export function Contact({ interest = interests[0] }: { interest?: string }) {
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -412,11 +421,7 @@ export function Contact({ interest = interests[0] }: { interest?: string }) {
               </div>
               <div className="field">
                 <label htmlFor="interest">I'M INTERESTED IN</label>
-                <select id="interest" name="interest" defaultValue={interest} key={interest}>
-                  {interests.map((i) => (
-                    <option key={i}>{i}</option>
-                  ))}
-                </select>
+                <Select id="interest" name="interest" options={interestOptions} defaultValue={interest} />
               </div>
               <div className="field">
                 <label htmlFor="message">WHAT WOULD YOU LIKE TO AUTOMATE?</label>

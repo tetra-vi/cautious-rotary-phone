@@ -327,8 +327,7 @@ blockquote, li, figcaption, .tab span { text-wrap: pretty; }
 .quote figcaption span { font-size: 0.8rem; color: var(--text-3); }
 
 /* ---------- CTA / contact ---------- */
-.cta { position: relative; overflow: hidden; padding: clamp(40px, 6vw, 72px); display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; }
-.cta::after { content: ""; position: absolute; width: 520px; height: 520px; right: -160px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(8, 95, 206, 0.45), transparent 65%); z-index: -1; }
+.cta { position: relative; z-index: 2; background: radial-gradient(circle 260px at calc(100% - 100px) 60px, rgba(8, 95, 206, 0.45), transparent 65%), var(--surface); padding: clamp(40px, 6vw, 72px); display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; }
 .cta h2 { margin: 18px 0 18px; }
 .contact-lines { display: grid; gap: 14px; margin-top: 32px; }
 .contact-lines a { display: inline-flex; align-items: center; gap: 12px; font-size: 1.02rem; }
@@ -344,6 +343,49 @@ form.contact { display: grid; gap: 14px; }
 .field textarea { min-height: 110px; resize: vertical; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 4px rgba(76, 190, 216, 0.12); }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+/* custom select */
+.select { position: relative; }
+.select-trigger {
+  width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 10px; border-radius: 12px;
+  border: 1px solid var(--border); background: rgba(5, 8, 14, 0.6); color: var(--text); font: inherit; font-size: 0.95rem;
+  text-align: left; cursor: pointer; transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.select-trigger:hover { border-color: var(--border-strong); background: rgba(10, 16, 25, 0.7); }
+.select-trigger:focus-visible, .select.is-open .select-trigger { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 4px rgba(76, 190, 216, 0.12); }
+.select-value { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.select-ico {
+  flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 9px;
+  background: linear-gradient(135deg, rgba(76, 190, 216, 0.18), rgba(60, 228, 148, 0.1)); border: 1px solid rgba(76, 190, 216, 0.25);
+  color: var(--cyan);
+}
+.select-ico svg { width: 17px; height: 17px; }
+.select-caret { flex: none; width: 18px; height: 18px; fill: none; stroke: var(--text-3); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s, stroke 0.2s; }
+.select.is-open .select-caret { transform: rotate(180deg); stroke: var(--cyan); }
+.select-list {
+  position: absolute; z-index: 30; left: 0; right: 0; top: calc(100% + 8px); margin: 0; padding: 6px; list-style: none;
+  border-radius: 16px; background: rgba(8, 13, 22, 0.94); border: 1px solid var(--border-strong);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(76, 190, 216, 0.06), 0 0 40px rgba(76, 190, 216, 0.08);
+  backdrop-filter: blur(18px); transform-origin: top center; max-height: min(360px, 60vh); overflow-y: auto;
+}
+.select-list li {
+  position: relative; display: flex; align-items: center; gap: 12px; padding: 9px 12px 9px 9px; border-radius: 11px;
+  cursor: pointer; color: var(--text-2); transition: background 0.15s, color 0.15s;
+}
+.select-list li + li { margin-top: 2px; }
+.select-list li.is-active { background: rgba(76, 190, 216, 0.09); color: var(--text); }
+.select-list li[aria-selected="true"] { color: var(--text); background: linear-gradient(90deg, rgba(76, 190, 216, 0.16), rgba(60, 228, 148, 0.05)); }
+.select-list li[aria-selected="true"]::before {
+  content: ""; position: absolute; left: -6px; top: 22%; bottom: 22%; width: 3px; border-radius: 3px;
+  background: linear-gradient(var(--cyan), var(--green)); box-shadow: 0 0 10px var(--cyan);
+}
+.select-list li .select-ico { opacity: 0.75; transition: opacity 0.15s; }
+.select-list li.is-active .select-ico, .select-list li[aria-selected="true"] .select-ico { opacity: 1; }
+.select-text { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.select-text span { font-size: 0.93rem; font-weight: 500; }
+.select-text small { font-size: 0.76rem; color: var(--text-3); line-height: 1.35; }
+.select-check { flex: none; width: 18px; height: 18px; fill: none; stroke: var(--green); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transform: scale(0.6); transition: opacity 0.2s, transform 0.2s; }
+.select-list li[aria-selected="true"] .select-check { opacity: 1; transform: none; }
 .form-note { font-size: 0.78rem; color: var(--text-3); }
 
 /* ---------- footer ---------- */
