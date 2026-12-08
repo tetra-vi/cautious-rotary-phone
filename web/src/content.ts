@@ -1,5 +1,5 @@
-// Single source of truth for site copy. Sourced from the archived tetravi.com
-// content (old-site-content/) and reframed AI-first.
+// Single source of truth for site copy. Sourced from the original tetravi.com
+// content and reframed AI-first.
 
 export const contact = {
   email: "hello@tetravi.com",
