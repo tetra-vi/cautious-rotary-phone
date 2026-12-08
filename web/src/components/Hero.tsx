@@ -1,3 +1,4 @@
+import { asset } from "../lib/asset";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { heroStats } from "../content";
@@ -101,11 +102,11 @@ export default function Hero() {
         >
           <div className="core-glow" />
           {webgl ? (
-            <Suspense fallback={<img className="core-fallback" src="/assets/brand/tetravi-mark.svg" alt="" />}>
+            <Suspense fallback={<img className="core-fallback" src={asset("/assets/brand/tetravi-mark.svg")} alt="" />}>
               <CoreScene />
             </Suspense>
           ) : (
-            <img className="core-fallback" src="/assets/brand/tetravi-mark.svg" alt="" />
+            <img className="core-fallback" src={asset("/assets/brand/tetravi-mark.svg")} alt="" />
           )}
 
           <div className="glass node node-a">

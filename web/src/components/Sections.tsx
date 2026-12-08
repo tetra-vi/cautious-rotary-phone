@@ -1,3 +1,4 @@
+import { asset } from "../lib/asset";
 import { useEffect, useState, type FormEvent } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Link } from "react-router";
@@ -12,7 +13,7 @@ function LogoRail({ items, reverse }: { items: ClientLogo[]; reverse?: boolean }
     <ul className={`rail${reverse ? " reverse" : ""}`}>
       {[...items, ...items].map((c, i) => (
         <li key={i} className={`logo-tile${c.tone ? " tone" : ""}`} aria-hidden={i >= items.length || undefined}>
-          <img src={`/assets/clients/${c.logo}.png`} alt={i >= items.length ? "" : c.name} loading="lazy" decoding="async" />
+          <img src={asset(`/assets/clients/${c.logo}.png`)} alt={i >= items.length ? "" : c.name} loading="lazy" decoding="async" />
         </li>
       ))}
     </ul>

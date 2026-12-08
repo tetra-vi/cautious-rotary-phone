@@ -1,3 +1,4 @@
+import { asset } from "./lib/asset";
 // Single source of truth for site copy. Sourced from the original tetravi.com
 // content and reframed AI-first.
 
@@ -136,12 +137,12 @@ export const studio = [
 ];
 
 export const work = [
-  { slug: "wedsbook", title: "WedsBook", tag: "Platform", img: "/assets/work/wedsbook.png" },
-  { slug: "ezy-sim", title: "Ezy Sim", tag: "Telecom", img: "/assets/work/ezy-sim.png" },
-  { slug: "ignite-sports-club", title: "Ignite Sports Club", tag: "Sports · Canada", img: "/assets/work/ignite-sports-club.png" },
-  { slug: "royal-xpose", title: "Royal Xpose", tag: "Brand", img: "/assets/work/royal-xpose.png" },
-  { slug: "delft-village-stay", title: "Delft Village Stay", tag: "Hospitality", img: "/assets/work/delft-village-stay.png" },
-  { slug: "nature-wins", title: "Nature Wins", tag: "E-commerce", img: "/assets/work/nature-wins.png" },
+  { slug: "wedsbook", title: "WedsBook", tag: "Platform", img: asset("/assets/work/wedsbook.png") },
+  { slug: "ezy-sim", title: "Ezy Sim", tag: "Telecom", img: asset("/assets/work/ezy-sim.png") },
+  { slug: "ignite-sports-club", title: "Ignite Sports Club", tag: "Sports · Canada", img: asset("/assets/work/ignite-sports-club.png") },
+  { slug: "royal-xpose", title: "Royal Xpose", tag: "Brand", img: asset("/assets/work/royal-xpose.png") },
+  { slug: "delft-village-stay", title: "Delft Village Stay", tag: "Hospitality", img: asset("/assets/work/delft-village-stay.png") },
+  { slug: "nature-wins", title: "Nature Wins", tag: "E-commerce", img: asset("/assets/work/nature-wins.png") },
 ];
 
 

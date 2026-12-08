@@ -1,3 +1,4 @@
+import { asset } from "../lib/asset";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link, useParams } from "react-router";
 import { motion, useScroll, useSpring } from "motion/react";
@@ -25,7 +26,7 @@ const components: Components = {
   h3: ({ children }) => <h3 id={slugify(textOf(children))}>{children}</h3>,
   img: ({ src, alt }) => (
     <figure className="md-figure">
-      <img src={typeof src === "string" ? src : ""} alt={alt ?? ""} loading="lazy" />
+      <img src={typeof src === "string" ? asset(src) : ""} alt={alt ?? ""} loading="lazy" />
       {alt && <figcaption>{alt}</figcaption>}
     </figure>
   ),
@@ -72,7 +73,7 @@ function Byline({ author, post }: { author?: Author; post: PostMeta }) {
         </div>
       ) : (
         <div className="byline-author">
-          <img src="/assets/brand/tetravi-mark.svg" alt="" width={44} height={44} className="is-mark" />
+          <img src={asset("/assets/brand/tetravi-mark.svg")} alt="" width={44} height={44} className="is-mark" />
           <div>
             <strong>Tetra VI Team</strong>
             <span>AI Solutions Studio</span>

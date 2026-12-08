@@ -11,7 +11,9 @@ export type PostMeta = {
   category: string;
 };
 
-export const posts: PostMeta[] = meta;
+import { asset } from "./asset";
+
+export const posts: PostMeta[] = meta.map((p) => ({ ...p, cover: asset(p.cover) }));
 export const getPost = (slug?: string) => posts.find((p) => p.slug === slug);
 
 // Markdown bodies are code-split: each article loads only when opened.

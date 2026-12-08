@@ -1,3 +1,4 @@
+import { asset } from "../lib/asset";
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router";
 import { motion, useScroll, useSpring } from "motion/react";
@@ -7,7 +8,7 @@ import { Icon } from "./ui";
 export function Logo() {
   return (
     <Link to="/" className="brand" aria-label="Tetra VI home">
-      <img src="/assets/brand/tetravi-mark.svg" alt="" width={30} height={39} />
+      <img src={asset("/assets/brand/tetravi-mark.svg")} alt="" width={30} height={39} />
       <span className="wordmark">
         TETRA<small>vi</small>
       </span>
