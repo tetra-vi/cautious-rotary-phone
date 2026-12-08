@@ -1,0 +1,12 @@
+# dependencies & build output
+node_modules/
+dist/
+
+# local / editor
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+*.tsbuildinfo

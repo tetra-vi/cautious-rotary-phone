@@ -1,0 +1,44 @@
+# Tetra VI — Apache / Hostinger config for the React single-page app
+Options -Indexes
+RewriteEngine On
+
+# --- 1. Remove the hacked SEO-spam URLs and old WordPress endpoints (410 Gone) ---
+RewriteRule ^items(/.*)?$ - [G,L]
+RewriteRule ^(wp-admin|wp-includes|wp-content|wp-json)(/.*)?$ - [G,L]
+RewriteRule ^(wp-login\.php|xmlrpc\.php|wp-sitemap.*\.xml)$ - [G,L]
+RewriteRule ^(udesign_template|member|elements|social-share|sample-page)(/.*)?$ - [G,L]
+
+# --- 2. Keep SEO: 301 old WordPress pages to their new homes ---
+RewriteRule ^(ai-machine-learning|web-development|mobile-application-development|ui-ux-design|seo-digital-marketing|data-analytics-business-intelligence)/?$ /services/$1 [R=301,L]
+RewriteRule ^demo/?$ /services [R=301,L]
+RewriteRule ^blog/?$ /insights [R=301,L]
+RewriteRule ^about-us/?$ / [R=301,L]
+RewriteRule ^contact-us/?$ /#contact [R=301,NE,L]
+RewriteRule ^job-openings/?$ /#contact [R=301,NE,L]
+RewriteRule ^portfolio(/.*)?$ /#work [R=301,NE,L]
+RewriteRule ^(prompt-smarter-spend-fewer-tokens-the-ai-coding-tool-cheat-sheet|token-saving-workflow-for-developers-how-to-use-ai-coding-tools-more-efficiently|beyond-chatbots-why-agentic-ai-is-the-future-of-automation|beyond-coding-alone-how-ai-is-changing-software-development|google-colab-just-got-supercharged-meet-your-new-ai-data-science-sidekick|exploring-kaggle-the-ultimate-hub-for-data-science-enthusiasts|integration-of-machine-learning-algorithms-with-smart-collars-forpredictive-pet-health-management)/?$ /insights/$1 [R=301,L]
+
+# --- 3. Single-page app fallback: serve index.html for app routes ---
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]
+
+# --- 4. Security headers ---
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  <FilesMatch "\.(js|css|png|jpe?g|webp|svg|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "index\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+# Never execute PHP anywhere in this site
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>

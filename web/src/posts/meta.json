@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "prompt-smarter-spend-fewer-tokens-the-ai-coding-tool-cheat-sheet",
+    "title": "Prompt Smarter, Spend Fewer Tokens: The AI Coding Tool Cheat Sheet",
+    "date": "2026-06-18",
+    "excerpt": "A vague or overloaded prompt doesn’t just give you worse code — it burns through your token budget, forces you into multiple rounds of corrections, and slows down your entire workflow. A clear,…",
+    "cover": "/assets/blog/prompt-smarter/AI-PROMT-2.png",
+    "readMinutes": 7
+  },
+  {
+    "slug": "token-saving-workflow-for-developers-how-to-use-ai-coding-tools-more-efficiently",
+    "title": "Token-Saving Workflow for Developers: How to Use AI Coding Tools More Efficiently",
+    "date": "2026-06-18",
+    "excerpt": "Most developers jump into AI coding tools with one big prompt. They paste an entire file, describe the bug, explain the context, ask for the fix — all at once. The result? A long, noisy reply that…",
+    "cover": "/assets/blog/token-saving-workflow/AI-PROMT02.png",
+    "readMinutes": 4
+  },
+  {
+    "slug": "beyond-chatbots-why-agentic-ai-is-the-future-of-automation",
+    "title": "Beyond Chatbots: Why Agentic AI Is the Future of Automation",
+    "date": "2026-06-16",
+    "excerpt": "You visit a website because your order hasn’t arrived. A chat window pops up and…",
+    "cover": "/assets/blog/agentic-ai/ChatGPT-Image-Jun-16-2026-03_54_53-PM.png",
+    "readMinutes": 5
+  },
+  {
+    "slug": "beyond-coding-alone-how-ai-is-changing-software-development",
+    "title": "Beyond Coding Alone: How AI Is Changing Software Development",
+    "date": "2026-06-16",
+    "excerpt": "You know what you want to build, but you can’t remember the exact syntax for a database query. You spend 20 minutes searching for the correct code, copy examples from documentation, and then fight…",
+    "cover": "/assets/blog/ai-software-development/ChatGPT-Image-Jun-16-2026-03_49_06-PM.png",
+    "readMinutes": 5
+  },
+  {
+    "slug": "google-colab-just-got-supercharged-meet-your-new-ai-data-science-sidekick",
+    "title": "Google Colab Just Got Supercharged. Meet Your New AI Data Science Sidekick",
+    "date": "2025-03-07",
+    "excerpt": "Ever felt like wrestling with data is more like wrestling an octopus? You’re not alone. Wrangling spreadsheets, visualizing trends, and building predictive models can be a real headache, even for…",
+    "cover": "/assets/blog/google-colab/Designer-4.jpeg",
+    "readMinutes": 3
+  },
+  {
+    "slug": "exploring-kaggle-the-ultimate-hub-for-data-science-enthusiasts",
+    "title": "Exploring Kaggle: The Ultimate Hub for Data Science Enthusiasts",
+    "date": "2025-03-06",
+    "excerpt": "In recent years, technology has significantly transformed pet care, particularly with the emergence of smart collars. These devices offer advanced features such as GPS tracking, activity monitoring,…",
+    "cover": "/assets/blog/kaggle/WhatsApp-Image-2025-03-05-at-21.35.10_0564efb8.jpg",
+    "readMinutes": 2
+  },
+  {
+    "slug": "integration-of-machine-learning-algorithms-with-smart-collars-forpredictive-pet-health-management",
+    "title": "Integration of Machine Learning Algorithms with Smart Collars for Predictive Pet Health Management",
+    "date": "2023-08-11",
+    "excerpt": "In recent years, technology has significantly transformed pet care, particularly with the  \nemergence of smart collars. These devices offer advanced features such as GPS tracking,  \nactivity…",
+    "cover": "/assets/blog/smart-collars-pet-health/WhatsApp-Image-2025-03-01-at-16.11.31_4710237c-1.jpg",
+    "readMinutes": 3
+  }
+]
