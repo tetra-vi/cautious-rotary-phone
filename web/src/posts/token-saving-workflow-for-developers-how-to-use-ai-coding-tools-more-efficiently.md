@@ -1,4 +1,4 @@
-A practical guide for Claude Code, Codex, and similar AI coding assistants
+_A practical guide for Claude Code, Codex, and similar AI coding assistants._
 
 Most developers jump into AI coding tools with one big prompt. They paste an entire file, describe the bug, explain the context, ask for the fix — all at once. The result? A long, noisy reply that takes forever to review, often misses the mark, and kicks off a frustrating back-and-forth loop.
 
@@ -31,29 +31,29 @@ The benefits are compounding:
 
 Here’s a simple, repeatable process designed for Claude Code, Codex, and similar tools:
 
-#### Step 1 — Ask for Diagnosis 🔍
+### Step 1 — Ask for Diagnosis 🔍
 
 Before asking for a fix, ask the model to _understand the problem first_. This forces clarity and surfaces the real issue without generating unnecessary code.
 
-#### Step 2 — Request a Short Plan 📋
+### Step 2 — Request a Short Plan 📋
 
 Ask for a concise action plan — 2 to 5 steps. This keeps the model aligned with your intent before writing a single line of code.
 
-#### Step 3 — Get Only the Changed Code `</>`
+### Step 3 — Get Only the Changed Code `</>`
 
 Instead of asking for full files, request **only the specific code blocks that change**. This dramatically cuts token usage and makes diffs easy to review.
 
-#### Step 4 — Run Tests or Review 🧪
+### Step 4 — Run Tests or Review 🧪
 
 Ask what tests or checks to run for the change. Let the model guide QA rather than assuming coverage.
 
-#### Step 5 — Ask for a Short Summary 📄
+### Step 5 — Ask for a Short Summary 📄
 
 Wrap up with a 3-bullet summary of what changed. This creates a mini audit trail and helps you context-switch cleanly.
 
 > **_The core principle: chunk the task. Keep the conversation focused._**
 
-#### A Better Prompt Sequence — In Practice
+## A Better Prompt Sequence — In Practice
 
 Here’s what this workflow looks like with a real example. Say you have a login bug in `src/pages/Login.jsx`. Instead of one overloaded message, you’d send:
 
@@ -61,11 +61,11 @@ Here’s what this workflow looks like with a real example. Say you have a login
 
 Each reply is short, targeted, and easy to verify. You’re never wading through walls of text trying to figure out what changed.
 
-#### Quick Token-Saving Rules
+## Quick Token-Saving Rules
 
 These habits take 30 seconds to learn and will pay dividends every single day.
 
-#### Do This
+### Do This
 
 -   **Be specific** — Name the file, the function, the exact behaviour you expect.
 
@@ -77,7 +77,7 @@ These habits take 30 seconds to learn and will pay dividends every single day.
 
 -   **Start a fresh thread for a new task** — Context from old conversations pollutes new ones.
 
-#### Avoid This
+### Avoid This
 
 -   **Dumping the whole codebase** — More context ≠ better results.
 
@@ -87,7 +87,7 @@ These habits take 30 seconds to learn and will pay dividends every single day.
 
 -   **Long, vague instructions** — “Make it better” is not a prompt.
 
-#### The Payoff
+## The Payoff
 
 When you adopt staged prompting, three things improve immediately:
 
@@ -97,18 +97,8 @@ When you adopt staged prompting, three things improve immediately:
 
 **Better code output** — Higher quality, fewer iterations. The feedback loop gets tighter and faster.
 
-#### Final Thought
+## Final Thought
 
 AI coding tools are powerful — but they’re tools, not mind readers. The quality of what you get out is directly tied to the structure you put in. Staged prompting isn’t just about saving tokens; it’s about **building a workflow that makes you a more effective developer**.
 
 Start small. Take your next debugging session and break it into 5 focused prompts instead of one big one. You’ll be surprised how much cleaner the whole experience becomes
-
-![Padmappiriyan](/assets/blog/token-saving-workflow/1760192806646-1.jpeg)
-
-### Padmappiriyan
-
-Software Engineer
-
-Building the future through code, creativity, and continuous learning.
-
-LinkedIn [GitHub](https://github.com/yourhandle)

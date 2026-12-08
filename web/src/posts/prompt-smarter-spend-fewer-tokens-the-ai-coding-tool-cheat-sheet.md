@@ -2,7 +2,7 @@ A vague or overloaded prompt doesn’t just give you worse code — it burns
 
 This guide breaks down five practical habits that will help you write better prompts, save tokens, and get cleaner code output — with real examples you can copy and adapt.
 
-## Start With the Goal
+## 1. Start With the Goal
 
 Tell the tool what success looks like.
 
@@ -20,54 +20,54 @@ How to do it:
 
 **d) Add constraints** Mention any limitations — no new libraries, don’t touch the API, keep it mobile-first, etc. This prevents the AI from “helpfully” introducing changes you didn’t ask for.
 
-Example Prompt:
-
-Fix the login validation bug in src/pages/Login.jsx.  
-Use the existing React setup.  
-Return only the changed code block.  
-  
+```text
+Fix the login validation bug in src/pages/Login.jsx.
+Use the existing React setup.
+Return only the changed code block.
+```
 
 Notice how this single prompt covers all four elements: the task (fix a bug), the stack (React, existing setup), the output (only the changed code), and an implicit constraint (don’t touch anything else).
 
 **Bottom line:** Better prompts = fewer corrections. The few extra seconds spent framing your request properly will save you several rounds of “no, that’s not what I meant.”
 
-2\. Share Only Relevant Context
+## 2. Share Only Relevant Context
 
-The 5 Rules of Good Context:
+### The 5 rules of good context
 
 01.**Mention exact file paths** Instead of saying “the login file,” point directly to the file: `src/pages/Login.jsx`. This lets the AI (especially in tools with file system access) go straight to the source instead of guessing.
 
-**02.Paste only needed snippets** If the bug is in one function, paste that function — not the whole file, and definitely not the whole project. A 20-line snippet is often more useful than a 2,000-line file dump.
+**2. Paste only needed snippets** If the bug is in one function, paste that function — not the whole file, and definitely not the whole project. A 20-line snippet is often more useful than a 2,000-line file dump.
 
 **3\. Summarize old discussion** If you’ve been working on something for a while, don’t paste the entire chat history. Summarize the key decisions in 2–3 lines: _“We already switched from REST to GraphQL and renamed the User model to Account.”_
 
 **4\. Share the real error** Include the actual error message or failing behavior — not a paraphrase like “it’s broken.” Exact error text gives the model something concrete to diagnose.
 
-**05.Avoid duplicate context** If you’ve already shared a piece of code or an explanation earlier in the conversation, don’t paste it again. Reference it instead: _“using the same component structure as before.”_
+**5. Avoid duplicate context** If you’ve already shared a piece of code or an explanation earlier in the conversation, don’t paste it again. Reference it instead: _“using the same component structure as before.”_
 
-#### What “Good Context” Looks Like:
+### What good context looks like
 
 -   **Relevant file** — the specific file involved in the task
--    **Real error** — the exact error message or failing test output
+-    **Real error** — the exact error message or failing test output
 -   **Expected result** — what the correct behavior should look like
 
-Instead of:-
+Instead of:
 
 "Here's my whole project folder, something's wrong with the login, can you fix it?"
 
 Try:
 
-File: src/pages/Login.jsx (snippet below)  
-Error: "TypeError: Cannot read properties of undefined (reading 'email')"  
-Expected: Form should validate email format before submitting.  
-  
+```text
+File: src/pages/Login.jsx (snippet below)
+Error: "TypeError: Cannot read properties of undefined (reading 'email')"
+Expected: Form should validate email format before submitting.
+```
 \[paste only the relevant 15-20 lines of code\]
 
 This gives the AI exactly what it needs to diagnose and fix the issue — without forcing it to read through thousands of irrelevant lines, which costs tokens and increases the chance of misdiagnosis.
 
 **Bottom line:** Relevant context saves tokens _and_ improves accuracy. It’s a win-win.
 
-3\. Use a Token-Saving Workflow
+## 3. Use a Token-Saving Workflow
 
 Ask in stages instead of everything at once.
 
@@ -85,7 +85,7 @@ The 5-Step Workflow:
 
 **Step 5 — Ask for a short summary** Wrap up with a brief recap of what changed and why. This is useful for documentation, commit messages, or just your own understanding — and it’s a tiny, cheap request compared to the alternative of re-reading the entire conversation later.
 
-### Best Practice:
+### Best practice
 
 > _Ask for the plan first → Then request the patch or code changes → Finally, ask for a short recap._
 
@@ -93,36 +93,46 @@ Example in Action:
 
 Stage 1 (Diagnosis):
 
-Looking at src/utils/validation.js, why might the email regex   
-be failing on addresses with a "+" character?  
+```text
+Looking at src/utils/validation.js, why might the email regex
+be failing on addresses with a "+" character?
+```
 
 Stage 2 (Plan):
 
-Give me a short plan (3-4 lines) to fix this without breaking   
-existing validation for other formats.  
+```text
+Give me a short plan (3-4 lines) to fix this without breaking
+existing validation for other formats.
+```
 
 Stage 3 (Implementation):
 
-Apply that plan. Return only the changed regex line and   
-the updated function signature if needed.  
+```text
+Apply that plan. Return only the changed regex line and
+the updated function signature if needed.
+```
 
 Stage 4 (Review):
 
-List 3 edge case emails I should test this against.  
+```text
+List 3 edge case emails I should test this against.
+```
 
 Stage 5 (Summary):
 
-Summarize this fix in 2 lines for my commit message.  
+```text
+Summarize this fix in 2 lines for my commit message.
+```
 
 Each stage is short, focused, and cheap. Compare that to one giant prompt asking for “diagnosis, plan, fix, tests, and explanation all at once” — which often results in a long, sprawling response that’s harder to review and more expensive to generate.
 
 **Bottom line:** Chunking the task keeps responses shorter, more focused, and easier to verify — which means less wasted output and fewer wasted tokens.
 
-## 4\. Quick Token-Saving Rules (Cheat Sheet)
+## 4. Quick Token-Saving Rules (Cheat Sheet)
 
 To wrap things up, here are five simple habits — and three things to avoid — that will make your AI coding sessions noticeably more efficient.
 
-## Do This
+### Do this
 
 **1\. Be specific** Vague prompts produce vague (or wrong) results. Specificity is the cheapest investment you can make in a prompt.
 
@@ -134,7 +144,7 @@ To wrap things up, here are five simple habits — and three things to avoid
 
 **5\. Start a fresh thread for a new task** Don’t let one long conversation balloon into a mixed bag of unrelated tasks. A new thread = a clean context= fewer wasted tokens re-explaining things.
 
-Avoid this:
+### Avoid this
 
 **1\. Dumping the whole codebase** This is the single biggest token-waster. The model doesn’t need 50 files to fix one bug.
 
@@ -142,7 +152,7 @@ Avoid this:
 
 **3\. Combining multiple tasks in one prompt** “Fix the login bug, also refactor the navbar, and also add dark mode” — each of these deserves its own focused prompt (and likely its own thread).
 
-#### Putting It All Together
+## Putting It All Together
 
 Here’s what a well-structured, token-efficient prompt looks like when you combine everything from this guide:
 
@@ -159,20 +169,10 @@ This single prompt:
 
 The result? Fewer corrections, lower token usage, and code that’s actually usable on the first try.
 
-#### Final Thoughts
+## Final Thoughts
 
 AI coding tools are powerful, but they’re not mind readers. The quality of your output is directly tied to the quality of your input. By starting with a clear goal, sharing only relevant context, working in stages, and following a few simple habits, you can dramatically cut down on wasted tokens — while getting better, more reliable code.
 
-## Better prompts = fewer corrections = lower costs = faster development.
+> **Better prompts = fewer corrections = lower costs = faster development.**
 
 ![](/assets/blog/prompt-smarter/image-11.png)
-
-![Padmappiriyan](/assets/blog/prompt-smarter/1760192806646-1.jpeg)
-
-### Padmappiriyan
-
-Software Engineer
-
-Building the future through code, creativity, and continuous learning.
-
-LinkedIn [GitHub](https://github.com/yourhandle)

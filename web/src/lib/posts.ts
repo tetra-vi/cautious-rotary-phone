@@ -7,6 +7,8 @@ export type PostMeta = {
   excerpt: string;
   cover: string;
   readMinutes: number;
+  author: string;
+  category: string;
 };
 
 export const posts: PostMeta[] = meta;
@@ -18,6 +20,8 @@ const bodies = import.meta.glob("../posts/*.md", { query: "?raw", import: "defau
   () => Promise<string>
 >;
 export const loadPostBody = (slug: string) => bodies[`../posts/${slug}.md`]?.() ?? Promise.resolve("");
+
+export const categories = [...new Set(meta.map((p) => p.category))];
 
 export const formatDate = (iso: string) =>
   new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });

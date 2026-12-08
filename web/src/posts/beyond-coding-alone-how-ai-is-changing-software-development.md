@@ -12,7 +12,7 @@ Today, things are changing.
 
 Developers now have a powerful assistant working alongside them:
 
-## Artificial Intelligence (AI).
+**Artificial Intelligence (AI).**
 
 But what exactly does AI do in software development?
 
@@ -36,7 +36,7 @@ AI simply helps you get there faster.
 
 ## What Can AI Actually Do?
 
-## 1\. Generate Code
+### 1\. Generate Code
 
 Suppose you need to create a login page or set up a simple server.
 
@@ -50,11 +50,11 @@ AI can generate the starting code within seconds.
 
 You don’t have to begin with a blank page anymore.
 
-## Think of it as getting a first draft instead of writing the entire essay yourself.
+> **Think of it as getting a first draft instead of writing the entire essay yourself.**
 
 * * *
 
-## 2\. Find Bugs Before They Become Problems
+### 2\. Find Bugs Before They Become Problems
 
 Every developer has experienced this.
 
@@ -74,7 +74,7 @@ This helps you catch issues earlier and saves valuable time.
 
 * * *
 
-## 3\. Explain Confusing Code
+### 3\. Explain Confusing Code
 
 Reading someone else’s code can feel like trying to understand another language.
 
@@ -90,7 +90,7 @@ It’s like having a tutor available whenever you need one.
 
 * * *
 
-## 4\. Write Tests and Documentation
+### 4\. Write Tests and Documentation
 
 Many developers enjoy building features.
 
@@ -100,10 +100,10 @@ Yet both are extremely important.
 
 AI can help by:
 
--   Generating unit tests, 
--   Suggesting test cases, 
--   Creating API documentation, 
--   Explaining how different parts of the system work. 
+-   Generating unit tests, 
+-   Suggesting test cases, 
+-   Creating API documentation, 
+-   Explaining how different parts of the system work. 
 
 This reduces repetitive work and allows developers to focus on solving problems.
 
@@ -113,13 +113,13 @@ This reduces repetitive work and allows developers to focus on solving problems.
 
 The best developers don’t let AI do everything.
 
-Instead, they work **with** AI.
+Instead, they work **with** AI.
 
 Here’s what that process usually looks like.
 
 * * *
 
-## Step 1: Define the Problem
+### Step 1: Define the Problem
 
 Everything starts with a clear instruction.
 
@@ -131,20 +131,20 @@ The better your instructions, the better the AI’s suggestions.
 
 * * *
 
-## Step 2: AI Generates Suggestions
+### Step 2: AI Generates Suggestions
 
 Based on your request, AI produces code that attempts to solve the problem.
 
 This might include:
 
--   User interface components, 
--   API integrations, 
--   Database queries, 
--   Validation logic. 
+-   User interface components, 
+-   API integrations, 
+-   Database queries, 
+-   Validation logic. 
 
 * * *
 
-## Step 3: The Developer Reviews Everything
+### Step 3: The Developer Reviews Everything
 
 This is the most important step.
 
@@ -152,16 +152,16 @@ AI is helpful, but it is not always correct.
 
 Developers must review the generated code and ask questions such as:
 
--   Is this secure? 
--   Does it follow our project standards? 
--   Is the logic correct? 
--   Will it work in real situations? 
+-   Is this secure? 
+-   Does it follow our project standards? 
+-   Is the logic correct? 
+-   Will it work in real situations? 
 
 You remain responsible for the final decision.
 
 * * *
 
-## Step 4: Test and Improve
+### Step 4: Test and Improve
 
 After reviewing the code, developers test it.
 
@@ -175,7 +175,7 @@ until the feature works properly.
 
 * * *
 
-## Step 5: Release Faster
+### Step 5: Release Faster
 
 Because repetitive tasks take less time, teams can deliver features more quickly.
 
@@ -191,35 +191,35 @@ Here are a few examples.
 
 * * *
 
-## Frontend Development
+### Frontend Development
 
 Building user interfaces becomes faster.
 
 AI can help generate:
 
--   Forms, 
--   Dashboards, 
--   Responsive layouts, 
--   API integration code. 
+-   Forms, 
+-   Dashboards, 
+-   Responsive layouts, 
+-   API integration code. 
 
 Developers can spend more time improving the user experience.
 
 * * *
 
-## Backend Development
+### Backend Development
 
 AI can assist with:
 
--   Database models, 
--   API endpoints, 
--   Authentication logic, 
--   Error handling. 
+-   Database models, 
+-   API endpoints, 
+-   Authentication logic, 
+-   Error handling. 
 
 It provides a starting point that developers can refine.
 
 * * *
 
-## Quality Assurance (QA)
+### Quality Assurance (QA)
 
 Testing teams use AI to create automated tests that simulate user behavior.
 
@@ -227,7 +227,7 @@ This helps identify issues before customers encounter them.
 
 * * *
 
-## DevOps and Deployment
+### DevOps and Deployment
 
 AI can generate scripts and configuration files used to deploy applications to servers and cloud platforms.
 
@@ -239,7 +239,7 @@ This is one of the biggest concerns among beginners.
 
 The short answer is:
 
-## No.
+**No.**
 
 AI changes how developers work, but it doesn’t eliminate the need for them.
 
@@ -247,11 +247,11 @@ AI can write code.
 
 However, it cannot fully understand:
 
--   Business goals, 
--   User needs, 
--   Ethical decisions, 
--   Creative problem-solving, 
--   System design trade-offs. 
+-   Business goals, 
+-   User needs, 
+-   Ethical decisions, 
+-   Creative problem-solving, 
+-   System design trade-offs. 
 
 Humans are still needed to think critically and make informed decisions.
 
@@ -269,10 +269,10 @@ AI helps reduce that burden.
 
 Instead of memorizing every piece of syntax, beginners can focus on understanding:
 
--   Why code works, 
--   How to solve problems, 
--   How systems are designed, 
--   How users interact with software. 
+-   Why code works, 
+-   How to solve problems, 
+-   How systems are designed, 
+-   How users interact with software. 
 
 AI becomes a learning partner rather than a shortcut.
 
@@ -300,12 +300,12 @@ AI is transforming software development, but it isn’t replacing the developer 
 
 Think of AI as your sidekick:
 
--   It helps you start faster. 
--   It catches mistakes earlier. 
--   It explains difficult concepts. 
--   It reduces repetitive work. 
+-   It helps you start faster. 
+-   It catches mistakes earlier. 
+-   It explains difficult concepts. 
+-   It reduces repetitive work. 
 
-But **you** provide the ideas, make the decisions, and take responsibility for what gets built.
+But **you** provide the ideas, make the decisions, and take responsibility for what gets built.
 
 As you continue your journey in technology, don’t be afraid of these tools.
 
@@ -313,12 +313,4 @@ Learn to work alongside them.
 
 Because the future of coding isn’t about working harder.
 
-## It’s about working smarter—with AI by your side.
-
-![](/assets/blog/ai-software-development/ChatGPT-Image-Jun-8-2026-03_59_17-PM.png)
-
-##### Thajeevan
-
-#### Software Engineer
-
-Turning complex challenges into elegant software solutions, one line of code at a time.
+> **It’s about working smarter—with AI by your side.**

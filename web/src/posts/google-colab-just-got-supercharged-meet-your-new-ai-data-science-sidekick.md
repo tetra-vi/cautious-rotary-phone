@@ -13,7 +13,7 @@ Here’s what this amazing agent can do:
 -   **Boost Collaboration:** Easily share your notebooks with your team and work together seamlessly.
 -   **Give You Control:** The generated code is fully modifiable, so you can tweak it to your heart’s content.
 
-## What's the Big Deal?
+## How Does It Work?
 
 It’s surprisingly simple. You just:
 
@@ -45,7 +45,3 @@ Like any AI, this agent isn’t perfect. Google is still working to improve its 
 Google Colab is free, so you can start experimenting with the Data Science Agent right away. It’s a fantastic tool for learning, exploring, and unlocking the power of your data.
 
 This is a huge step forward in making AI-powered data analysis accessible to everyone. So, go ahead, dive into your data, and see what amazing insights you can uncover with your new AI sidekick!
-
-> ![](/assets/blog/google-colab/Screenshot-2025-03-06-103928.png)
-> 
-> Mithushan Sriskantharajah Co-Founder
