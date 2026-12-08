@@ -269,7 +269,7 @@ blockquote, li, figcaption, .tab span { text-wrap: pretty; }
 .card .link-arrow { margin-top: 22px; }
 .b-agents { grid-column: span 4; grid-row: span 2; display: flex; flex-direction: column; }
 .b-ml { grid-column: span 2; } .b-nlp { grid-column: span 2; }
-.b-cv, .b-pred, .b-rec { grid-column: span 2; }
+.b-cv, .b-predict, .b-rec { grid-column: span 2; }
 .c-cyan .icon { color: var(--cyan); box-shadow: 0 0 30px -8px var(--cyan); }
 .c-teal .icon { color: var(--teal); box-shadow: 0 0 30px -8px var(--teal); }
 .c-green .icon { color: var(--green); box-shadow: 0 0 30px -8px var(--green); }
@@ -458,7 +458,8 @@ form.contact { display: grid; gap: 14px; }
   .core { margin: 30px auto 0; max-width: 540px; }
   .bento { grid-template-columns: repeat(2, 1fr); }
   .b-agents { grid-column: span 2; grid-row: auto; }
-  .b-ml, .b-nlp, .b-cv, .b-pred, .b-rec { grid-column: span 1; }
+  .b-ml, .b-nlp, .b-cv, .b-predict { grid-column: span 1; }
+  .b-rec { grid-column: span 2; }
   .method, .studio { grid-template-columns: repeat(2, 1fr); }
   .insights { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
@@ -479,7 +480,7 @@ form.contact { display: grid; gap: 14px; }
   .hero-stats div { padding: 0 16px; }
   .hero-stats strong { font-size: 1.5rem; }
   .bento, .method, .studio, .work-grid, .quotes { grid-template-columns: 1fr; }
-  .b-agents, .b-ml, .b-nlp, .b-cv, .b-pred, .b-rec { grid-column: auto; }
+  .b-agents, .b-ml, .b-nlp, .b-cv, .b-predict, .b-rec { grid-column: auto; }
   .agent-flow { grid-template-columns: repeat(2, 1fr); row-gap: 20px; }
   .agent-flow::before { display: none; }
   .post-list .post { flex-direction: column; }
@@ -583,6 +584,9 @@ form.contact { display: grid; gap: 14px; }
 .crumbs [aria-current] { color: var(--text-2); }
 .section-foot { margin-top: var(--head-gap); display: flex; justify-content: center; }
 .card-link { margin-top: 18px; }
+.bento-cell > .card { display: flex; flex-direction: column; align-items: flex-start; }
+.bento-cell .agent-flow { align-self: stretch; }
+.bento-cell:not(.b-agents) .card-link { margin-top: auto; padding-top: 18px; }
 .mini .card-link { margin-top: 14px; font-size: 0.85rem; }
 
 /* service hero visual */
